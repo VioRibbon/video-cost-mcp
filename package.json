@@ -1,0 +1,35 @@
+{
+  "bin": {
+    "video-cost-mcp": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "description": "MCP server that compares AI video generation prices across providers and estimates cost before you generate.",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "kling",
+    "cost-estimation"
+  ],
+  "license": "MIT",
+  "name": "video-cost-mcp",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"test/*.test.js\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
